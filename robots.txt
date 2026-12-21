@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lottotrivo.superbancas.app/sitemap.xml
