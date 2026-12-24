@@ -1,18 +1,18 @@
 {
   "version": 1,
   "loteria": "LOTTO TRIVO",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "dates": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-22",
     "2026-12-21",
     "2026-12-20",
     "2026-12-19",
-    "2026-12-18",
-    "2026-12-17"
+    "2026-12-18"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "7549f31979bb109a544cb59e792fe25ce9a32b6f316dd4da9f0630d17fdba71b",
+  "revision": "d3a831b2af006d65d9af51bec69251bb2c346c7fc7fdb783bd9080820ed1d113",
   "resultados": [
     {
       "id": "2026-12-23|22:00",
