@@ -12,8 +12,69 @@
     "2026-12-26"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "82397ed349ceb87b70a05b25baefc7f8afae0b1a34d8b40b1c0cdc785f61bb00",
+  "revision": "0d094dc77def47629a1c2127ef6690dbaffb1710195baecf9973152ffc72c218",
   "resultados": [
+    {
+      "id": "2027-01-01|22:00",
+      "date": "2027-01-01",
+      "time": "22:00",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "2504"
+        },
+        {
+          "position": 2,
+          "number": "3787"
+        },
+        {
+          "position": 3,
+          "number": "4811"
+        },
+        {
+          "position": 4,
+          "number": "4223"
+        },
+        {
+          "position": 5,
+          "number": "4415"
+        },
+        {
+          "position": 6,
+          "number": "9174"
+        },
+        {
+          "position": 7,
+          "number": "2664"
+        },
+        {
+          "position": 8,
+          "number": "9521"
+        },
+        {
+          "position": 9,
+          "number": "1282"
+        },
+        {
+          "position": 10,
+          "number": "8314"
+        }
+      ],
+      "updatedAt": "2027-01-01T22:34:58-03:00",
+      "datetime": "2027-01-01T22:00:00-03:00",
+      "numeros": [
+        "2504",
+        "3787",
+        "4811",
+        "4223",
+        "4415",
+        "9174",
+        "2664",
+        "9521",
+        "1282",
+        "8314"
+      ]
+    },
     {
       "id": "2027-01-01|20:00",
       "date": "2027-01-01",
